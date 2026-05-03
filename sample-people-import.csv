@@ -1,0 +1,4 @@
+firstName,lastName,email,phone,address,education,portfolioUrl,status,onboardingDate
+John,Doe,john.doe@gmail.com,+250785010032,KK 559 St, Kigali city, Rwanda,Bachelor in Computer Science, ,Active,2024-01-15
+Jane,Smith,jane.smith@gmail.com,+250786010134,KK 688 ST, Kigali city, Rwanda,Bachelor in Computer Science, ,Active,2024-02-01
+Bob,Johnson,bob.johnson@gmail.com,+250787010234,KK 789 ST, Kigali city, Rwanda,Bachelor in Computer Science, ,Active,2024-01-20

@@ -1,0 +1,41 @@
+{
+  "common": {
+    "dashboard": "Aperçu",
+    "people": "Personnel",
+    "projects": "Projets",
+    "assignments": "Affectations",
+    "timeTracking": "Suivi du temps",
+    "settings": "Paramètres",
+    "logout": "Déconnexion",
+    "save": "Sauvegarder",
+    "cancel": "Annuler",
+    "loading": "Chargement...",
+    "actions": "Actions"
+  },
+  "dashboard": {
+    "title": "Tableau de Bord",
+    "subtitle": "Analyses de performance en temps réel",
+    "workforce": "Effectif",
+    "pipeline": "Pipeline",
+    "allocations": "Affectations",
+    "production": "Production",
+    "events": "Derniers événements système",
+    "capacity": "Capacité de la main-d'œuvre",
+    "avgAllocation": "Allocation moyenne",
+    "resourceLoad": "Charge des ressources",
+    "topContributors": "Top Contributeurs"
+  },
+  "audit": {
+    "title": "Journaux d'audit",
+    "subtitle": "Suivi de la conformité et historique des changements",
+    "timestamp": "Horodatage",
+    "action": "Action",
+    "entityType": "Type d'entité",
+    "performedBy": "Effectué par",
+    "details": "Détails",
+    "before": "Avant changement",
+    "after": "Après changement",
+    "noLogs": "Aucun journal d'audit trouvé",
+    "changeDetails": "Détails du changement"
+  }
+}

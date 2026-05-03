@@ -1,0 +1,41 @@
+{
+  "common": {
+    "dashboard": "Overview",
+    "people": "People",
+    "projects": "Projects",
+    "assignments": "Assignments",
+    "timeTracking": "Time Tracking",
+    "settings": "Settings",
+    "logout": "Logout",
+    "save": "Save Changes",
+    "cancel": "Cancel",
+    "loading": "Loading...",
+    "actions": "Actions"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Real-time performance analytics",
+    "workforce": "Workforce",
+    "pipeline": "Pipeline",
+    "allocations": "Allocations",
+    "production": "Production",
+    "events": "Latest System Events",
+    "capacity": "Workforce Capacity",
+    "avgAllocation": "Avg Allocation",
+    "resourceLoad": "Resource Load",
+    "topContributors": "Top Contributors"
+  },
+  "audit": {
+    "title": "Audit Logs",
+    "subtitle": "Compliance tracking and system change history",
+    "timestamp": "Timestamp",
+    "action": "Action",
+    "entityType": "Entity Type",
+    "performedBy": "Performed By",
+    "details": "Details",
+    "before": "Before Change",
+    "after": "After Change",
+    "noLogs": "No audit logs found",
+    "changeDetails": "Change Details"
+  }
+}

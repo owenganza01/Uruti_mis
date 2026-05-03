@@ -1,0 +1,52 @@
+{
+  "general": {
+    "companyName": "Uruti Hub",
+    "supportEmail": "ganzaowen23@gmail.com"
+  },
+  "timeTracking": {
+    "maxRetroactiveDays": 14,
+    "minHoursPerDay": 0.25,
+    "maxHoursPerDay": 24,
+    "workingDaysPerWeek": 5,
+    "escalationThresholdDays": 7
+  },
+  "documents": {
+    "maxFileSizeMB": 5,
+    "allowedMimeTypes": [
+      "application/pdf",
+      "application/msword",
+      "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "image/jpeg",
+      "image/png"
+    ]
+  },
+  "ui": {
+    "departments": [
+      "Engineering",
+      "Design",
+      "Product",
+      "Marketing",
+      "Sales",
+      "HR",
+      "Finance"
+    ],
+    "jobTitles": [
+      "Developer",
+      "Designer",
+      "Product Manager",
+      "Project Manager",
+      "QA Engineer"
+    ]
+  },
+  "integrations": {
+    "slackWebhookUrl": "https://hooks.slack.com/services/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",
+    "slackToken": "xoxe.xoxp-1-Mi0yLTEwNTgyOTE2NDg4ODIzLTEwNjAxOTcyMTU1NDI4LTEwNTgyOTQxMDg2Njc5LTEwNjI2NjY3OTU1NzQ0LTgwZDI5OGI4M2EwMjg0NmYxMTQ5ZTg1OTM1MGNhOGQ0NTVhZTA4OTE2OWEzMGY4OTJiYzEyMGMyZGQ4YjhiN2I",
+    "githubToken": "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",
+    "googleDomain": "",
+    "googleAdminEmail": "",
+    "googleClientEmail": "uruti-hub-provissioner@solid-groove-488715-a6.iam.gserviceaccount.com",
+    "googlePrivateKey": "\\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC8gT22ZdCu6KpX\\n0E+0HU0vdAUe1sUvO0W57ime5CD/g9TP3TU5J6PN2otbjCCuBPH87/8mKFNRDVoc\\ntlrvFTupDJinK4kn3e6qwgYpVvy5QuHrG7SQb1ulxr1sBpmAlkWfqWxbPahNE5oX\\nKxMfBHzUmQ34KKTxWM2Xd7QJuxSdDRUZxwhajg8oFflDNMOv+I3P8Czm2g2FkL3d\\ndGPpAQP1sfjjADklG1VOhhJTmWvUKn12LvUzzXbd7jBCFdw1V71LdvdX8+UAZ6Im\\nOdfbWMeMcY4eOoO6YbMaMO5YCe40ADGTBBuI08u14kx9pJgvmHIzeEODnRQ+BVnZ\\n+I+gVMt9AgMBAAECggEAC0Dp9sAoT7DbLofkojuXlowmHBu1ROcUeA+kU3SKFccA\\nhvJNUZ6wtELmS+5XKxxnd/K5+ESzCKUz6n/meNx7JdH3MQ+zzfn9XBteM8yaJNM9\\n2oPaaT8EqSZuu4q/UkJmYKxEKERLjmJrshNjvlfNvgFvKJAAnNnw2CiQyn3tMpzx\\nkpMHGO1ID4ubWwDoH7bmeXvlXHylLN514+YxDp0uNssIWXA/Ipp+neDZoiwc6pG4\\nllVfRXAgnCMqzz3rpeGe+zzwq30bFvo9ANOYtB32c8pqpr+BU1R7UIbP17qwGrgx\\nGu11r7ptIV/Em6eSpJXHHqIEmLX10E9bWbzFGMIhfwKBgQDlxiyAaOjPdF6P1oRI\\n66UT2Kixy5eF7vFkQCJWKTRH928A0g8FVYiMzl8hHN/OqjJXUhG0SJelqYrU4IU0\\nqYC3KADoBRq7yZf9NFufv1LNP4rnnphNQrKgp/mpbTYXjtIrVuQ8xfaCCS6zU0jo\\nlshdEoDEkHRQCewaT3K4yzezkwKBgQDSBTXajc4k61J1Meo2371+2R+1cje5DbLU\\n5XQD8n5TgEpJufHq1P7k35X6eIhnXhON8bwdLEnNp25R9wcgBKyJCwcYKVjHlcvA\\nnjUkiBKA1+K6ccCArWpkdrjuDfZMhpqefFdQ1BDCPq96MFVR0tKnV0QJF9RsggQi\\n1+MwFDUOrwKBgF2Bbi67grKZ2rmSRLcgHkebTds8zObWPCnd55tEnWAEE4oz8aTs\\nD+utOA1ToMiLfn0Giung+MWT30mOLOcna5gdkXDaUuzEtzN1kSvLQjkAeNiVM8mN\\nMQAsG2+VYAPqPSEh9TO+I/j7H6QeancslVE67GgRmSPRReHXHwqQuJQ9AoGAYCuW\\nn3+z1+ASICw9LeeCZGWUSYgF0C1fqHFxkKUoB6CFZAFLr9bc6X0gtlMfUwYXOjZp\\nh4pSOWPj9pCBqL27K/3qv7ufNbV4WbmYaCQPJQS2g9224rWGNH7Q6+Fk2WIBx3T0\\nnsSc7/W4cOFVEGTTpWEmfGt3EEDxF+t30vpN2W0CgYEA1uPLq3NcH8N/56KlFN/+\\nOaT7YHWVjRkO0qDQmKIbbkaSk8YP9scHSYoHDwAU3NeMJKMGcJwEmrYaJ8RuYHz1\\nxTzSNNjENEGZOvFt+qZL4uNcfbb6bj8bY2Ok0AAXwv5I8kBpUz7kR/eOXtjW2m3a\\n5TV402ZCRneumLHCx3VJr+0=\\n-----END PRIVATE KEY-----\\n",
+    "payrollApiUrl": "",
+    "payrollApiKey": ""
+  }
+}

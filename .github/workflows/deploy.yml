@@ -1,0 +1,113 @@
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches: [ "main", "develop" ]
+  pull_request:
+    branches: [ "main", "develop" ]
+
+jobs:
+  # 1. Quality Assurance Job
+  qa:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      # Install root dependencies
+      - name: Install Dependencies (Root)
+        run: npm ci
+
+      # Install workspace dependencies
+      - name: Install Dependencies (Workspaces)
+        run: |
+          cd Backend && npm ci
+          cd ../Frontend && npm ci
+          cd ../packages/shared && npm ci
+
+      # Linting (Check for code quality)
+      - name: Lint Backend
+        run: cd Backend && npm run lint --if-present
+
+      - name: Lint Frontend
+        run: cd Frontend && npm run lint --if-present
+
+      # Build Shared Package (Required for backend/frontend)
+      - name: Build Shared Package
+        run: cd packages/shared && npm run build
+
+      # Testing (Run unit tests)
+      # Note: We use --if-present because tests might not be fully set up yet
+      - name: Run Backend Tests
+        run: cd Backend && npm test --if-present
+
+      - name: Run Frontend Tests
+        run: cd Frontend && npm test --if-present
+
+  # 2. Build & Push Docker Images
+  build-and-push:
+    needs: qa
+    runs-on: ubuntu-latest
+    if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/develop')
+    permissions:
+      contents: read
+      packages: write
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Log in to GitHub Container Registry
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      # Build Backend Image
+      - name: Build and Push Backend
+        uses: docker/build-push-action@v5
+        with:
+          context: .
+          file: ./Backend/Dockerfile
+          push: true
+          tags: |
+            ghcr.io/${{ github.repository }}/backend:latest
+            ghcr.io/${{ github.repository }}/backend:${{ github.sha }}
+
+      # Build Frontend Image
+      - name: Build and Push Frontend
+        uses: docker/build-push-action@v5
+        with:
+          context: .
+          file: ./Frontend/Dockerfile
+          push: true
+          build-args: |
+            VITE_API_BASE_URL=https://api.urutihub.com/api/v1
+          tags: |
+            ghcr.io/${{ github.repository }}/frontend:latest
+            ghcr.io/${{ github.repository }}/frontend:${{ github.sha }}
+
+  # 3. Deploy to Staging (Mock/Placeholder)
+  deploy:
+    needs: build-and-push
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    environment: staging
+
+    steps:
+      - name: Deploy to Staging Server
+        run: |
+          echo "🚀 Deploying to Staging Server..."
+          echo "Connecting to ${{ secrets.STAGING_HOST }}..."
+          echo "Pulling latest images..."
+          echo "Restarting containers..."
+          # Real command would be:
+          # ssh user@host "cd /app && docker-compose pull && docker-compose up -d"
+          echo "✅ Deployment Complete!"

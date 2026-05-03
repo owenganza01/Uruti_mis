@@ -1,0 +1,10 @@
+node_modules
+dist
+build
+.git
+.env
+.DS_Store
+Backend/node_modules
+Backend/dist
+Frontend/node_modules
+Frontend/dist

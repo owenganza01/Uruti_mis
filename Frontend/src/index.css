@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#F4F6F9] text-[#2D2D2D] selection:bg-blue-100 selection:text-blue-900;
+  }
+}
+
+@layer components {
+  /* High-end Dashboard Shadows */
+  .shadow-dashboard {
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.04), 0 1px 2px 0 rgba(0, 0, 0, 0.02);
+  }
+
+  /* Analytical Buttons */
+  .btn-primary {
+    @apply px-4 py-2 text-white rounded-lg text-[10px] font-bold uppercase tracking-widest shadow-sm hover:shadow-md transition-all active:scale-95;
+    background-color: #3B82F6;
+  }
+  
+  .btn-primary:hover {
+    background-color: #2563EB;
+  }
+  
+  .btn-secondary {
+    @apply px-4 py-2 bg-white border border-neutral-border text-neutral-secondary rounded-lg text-[10px] font-bold uppercase tracking-widest hover:bg-gray-50 transition-all;
+  }
+}
