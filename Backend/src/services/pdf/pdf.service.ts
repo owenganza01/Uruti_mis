@@ -6,6 +6,7 @@ interface TeamStat {
   name: string;
   total_hours: number;
   projects: string[];
+  
 }
 
 export const generateWeeklyReportPDF = (
