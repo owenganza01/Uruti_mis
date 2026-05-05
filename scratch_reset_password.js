@@ -18,7 +18,7 @@ const pool = new Pool({
 });
 
 async function run() {
-  const email = 'ganzaowen23@gmail.com';
+  const email = 'john.manager@uruti.com';
   const newPassword = 'Password123!';
   const hashedPassword = await bcrypt.hash(newPassword, 10);
   
